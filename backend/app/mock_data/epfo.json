@@ -1,0 +1,12 @@
+{
+  "company_name": "Sample Corporation Ltd",
+  "establishment_code": "MHBAN0012345",
+  "total_employees": 5200,
+  "active_members": 4800,
+  "monthly_contribution": 2.1,
+  "compliance_rate": 98.5,
+  "last_payment_date": "2024-12-15",
+  "payment_regularity": "Regular",
+  "pending_dues": 0,
+  "inspection_remarks": "No adverse remarks"
+}

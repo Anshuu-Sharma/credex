@@ -1,0 +1,17 @@
+{
+  "company_name": "Sample Corporation Ltd",
+  "cibil_cmr_rank": 3,
+  "cibil_cmr_description": "Minimum Risk",
+  "credit_score": 780,
+  "total_credit_facilities": 12,
+  "active_facilities": 8,
+  "total_outstanding": 2450.5,
+  "overdue_amount": 0,
+  "dpd_history": [
+    {"month": "Jan-2024", "dpd": 0},
+    {"month": "Feb-2024", "dpd": 0},
+    {"month": "Mar-2024", "dpd": 0}
+  ],
+  "suit_filed_status": "No Suit Filed",
+  "willful_defaulter": false
+}

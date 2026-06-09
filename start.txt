@@ -1,0 +1,20 @@
+== Backend (Terminal 1) ==
+
+cd intelli-credit/backend
+source .venv/bin/activate
+python -m uvicorn app.main:app --reload
+
+Runs at http://localhost:8000
+
+
+== Frontend (Terminal 2) ==
+
+cd intelli-credit/frontend
+npm run dev
+
+Runs at http://localhost:3000
+
+
+== Seed Demo Data (once backend is running) ==
+
+curl -X POST http://localhost:8000/api/demo/seed

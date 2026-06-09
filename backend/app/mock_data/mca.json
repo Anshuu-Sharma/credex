@@ -1,0 +1,19 @@
+{
+  "company_name": "Sample Corporation Ltd",
+  "cin": "L12345MH2000PLC123456",
+  "registration_date": "2000-03-15",
+  "company_status": "Active",
+  "paid_up_capital": 500.0,
+  "authorized_capital": 1000.0,
+  "last_agm_date": "2024-09-30",
+  "last_balance_sheet_date": "2024-03-31",
+  "charges_registered": 5,
+  "charges_satisfied": 3,
+  "charges_open": 2,
+  "directors": [
+    {"name": "Rajesh Kumar", "din": "00123456", "designation": "Managing Director"},
+    {"name": "Priya Sharma", "din": "00234567", "designation": "Independent Director"},
+    {"name": "Amit Patel", "din": "00345678", "designation": "CFO & Director"}
+  ],
+  "compliance_status": "Compliant"
+}

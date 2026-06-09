@@ -1,0 +1,35 @@
+{
+  "company_name": "Sample Corporation Ltd",
+  "total_cases": 7,
+  "pending_cases": 3,
+  "disposed_cases": 4,
+  "cases": [
+    {
+      "case_number": "CS/2023/1234",
+      "court": "Bombay High Court",
+      "type": "Civil Suit",
+      "status": "Pending",
+      "filing_date": "2023-06-15",
+      "subject": "Contract dispute with vendor",
+      "amount_involved": 15.5
+    },
+    {
+      "case_number": "NCLT/2022/567",
+      "court": "NCLT Mumbai",
+      "type": "Company Petition",
+      "status": "Disposed",
+      "filing_date": "2022-01-10",
+      "subject": "Shareholder dispute - resolved",
+      "amount_involved": 50.0
+    },
+    {
+      "case_number": "TAX/2024/890",
+      "court": "Income Tax Appellate Tribunal",
+      "type": "Tax Appeal",
+      "status": "Pending",
+      "filing_date": "2024-02-20",
+      "subject": "Disputed tax demand FY2021-22",
+      "amount_involved": 8.3
+    }
+  ]
+}
